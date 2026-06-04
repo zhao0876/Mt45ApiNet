@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mt45ApiNet", "Mt45ApiNet\Mt45ApiNet.csproj", "{1321A5E8-D0EE-4230-9511-FAE66A35C6B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mt45ApiNetDemo", "Mt45ApiNetDemo\Mt45ApiNetDemo.csproj", "{6AAC6016-395C-4FD9-B018-232BA19DEA7B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1321A5E8-D0EE-4230-9511-FAE66A35C6B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1321A5E8-D0EE-4230-9511-FAE66A35C6B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1321A5E8-D0EE-4230-9511-FAE66A35C6B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1321A5E8-D0EE-4230-9511-FAE66A35C6B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AAC6016-395C-4FD9-B018-232BA19DEA7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AAC6016-395C-4FD9-B018-232BA19DEA7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AAC6016-395C-4FD9-B018-232BA19DEA7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AAC6016-395C-4FD9-B018-232BA19DEA7B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C10E4FDC-FDA5-4988-827B-A3E17BB9159D}
+	EndGlobalSection
+EndGlobal
