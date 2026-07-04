@@ -74,6 +74,11 @@ await MT5.Connect();
 var account = await MT5.AccountInfoInteger(ENUM_ACCOUNT_INFO_INTEGER.ACCOUNT_LOGIN);
 ```
 
+## 文档
+
+- [Mt45ApiNet 文档](https://www.fxbook.net/zh-cn/projects/mt45-api-net/)
+
+
 ## 许可证
 
 MIT License - 详见 [LICENSE](LICENSE) 文件
